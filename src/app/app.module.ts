@@ -10,6 +10,7 @@ import { TaskListComponent } from './components/task-list/task-list.component';
 import { HomeComponent } from './pages/home/home.component';
 import { CompletedComponent } from './pages/completed/completed.component';
 import { PendingComponent } from './pages/pending/pending.component';
+import { AboutComponent } from './pages/about/about.component';
 
 @NgModule({
   declarations: [
@@ -20,7 +21,8 @@ import { PendingComponent } from './pages/pending/pending.component';
     TaskListComponent,
     HomeComponent,
     CompletedComponent,
-    PendingComponent
+    PendingComponent,
+    AboutComponent
   ],
   imports: [
     BrowserModule,
