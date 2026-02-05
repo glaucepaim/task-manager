@@ -1,0 +1,31 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Estudar Angular",
+      "description": "Aprender sobre componentes e serviços",
+      "completed": false,
+      "priority": "high",
+      "dueDate": "2026-02-15",
+      "createdAt": "2026-02-01T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Preparar currículo",
+      "description": "Atualizar com projetos Angular",
+      "completed": true,
+      "priority": "medium",
+      "dueDate": "2026-02-10",
+      "createdAt": "2026-02-01T10:05:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Praticar TypeScript",
+      "description": "Exercícios de interfaces e tipos",
+      "completed": false,
+      "priority": "low",
+      "dueDate": "2026-02-20",
+      "createdAt": "2026-02-01T10:10:00.000Z"
+    }
+  ]
+}
