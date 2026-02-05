@@ -32,26 +32,29 @@ Aplicação de Gestão de Tarefas desenvolvida com Angular 16, TypeScript e RxJS
 - **JSON Server** - API REST simulada
 - **HTTP Client** - Comunicação com backend
 
-## Development server
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## 🚀 Instalação e Execução
 
-## Code scaffolding
+### Pré-requisitos
+- Node.js (v18 ou superior)
+- npm ou yarn
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+### Clonar o repositório
+`git clone` https://github.com/glaucepaim/task-manager.git
+`cd task-manager`
 
-## Build
+## Geração de código automática
+Execute `ng generate component component-name` para gerar um novo componente. Você também pode usar `ng generate directive|pipe|service|class|guard|interface|enum|module` para gerar outros tipos de arquivos.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
 
-## Running unit tests
+## Build de produção
+Execute `ng build` para compilar o projeto. Os arquivos compilados serão armazenados na pasta `dist/`.
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Executando testes unitários
+Execute `ng test` para rodar os testes unitários através d [Karma](https://karma-runner.github.io).
 
-## Running end-to-end tests
+## Executando testes end-to-end
+Execute `ng e2e` para rodar os testes end-to-end através de uma plataforma de sua escolha. Para usar este comando, você precisa primeiro adicionar um pacote que implemente capacidades de teste end-to-end.
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+## Ajuda adicional
+Para obter mais ajuda sobre o Angular CLI, use `ng help` ou consulte a página [Visão Geral e Referência de Comandos do Angular CLI](https://angular.io/cli).
