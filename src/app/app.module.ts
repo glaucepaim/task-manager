@@ -8,6 +8,7 @@ import { TaskFormComponent } from './components/task-form/task-form.component';
 import { TaskItemComponent } from './components/task-item/task-item.component';
 import { TaskListComponent } from './components/task-list/task-list.component';
 import { HomeComponent } from './pages/home/home.component';
+import { CompletedComponent } from './pages/completed/completed.component';
 
 @NgModule({
   declarations: [
@@ -16,7 +17,8 @@ import { HomeComponent } from './pages/home/home.component';
     TaskFormComponent,
     TaskItemComponent,
     TaskListComponent,
-    HomeComponent
+    HomeComponent,
+    CompletedComponent
   ],
   imports: [
     BrowserModule,
