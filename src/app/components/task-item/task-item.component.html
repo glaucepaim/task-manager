@@ -1,0 +1,34 @@
+<div class="task-item" [class.completed]="task.completed">
+  <div class="task-header">
+    <div class="task-title-section">
+      <input 
+        type="checkbox" 
+        [checked]="task.completed" 
+        (change)="onToggleComplete()"
+        class="task-checkbox"
+      >
+      <h3 [class.completed-text]="task.completed">{{ task.title }}</h3>
+    </div>
+    
+    <div class="task-actions">
+      <button (click)="onDelete()" class="btn-delete" title="Excluir">
+        🗑️
+      </button>
+    </div>
+  </div>
+
+  <div *ngIf="task.description" class="task-description">
+    {{ task.description }}
+  </div>
+
+  <div class="task-meta">
+    <span class="task-priority" [class]="getPriorityClass()">
+      {{ getPriorityIcon() }} {{ task.priority === 'low' ? 'Baixa' : task.priority === 'medium' ? 'Média' : 'Alta' }}
+    </span>
+    
+    <span *ngIf="task.dueDate" class="task-due-date" [class.overdue]="isOverdue()">
+      📅 {{ formatDate(task.dueDate) }}
+      <span *ngIf="isOverdue()" class="overdue-badge">ATRASADO</span>
+    </span>
+  </div>
+</div>

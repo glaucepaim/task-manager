@@ -1,0 +1,130 @@
+.task-item {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: all 0.3s;
+  border-left: 4px solid #667eea;
+}
+
+.task-item:hover {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  transform: translateX(5px);
+}
+
+.task-item.completed {
+  opacity: 0.7;
+  border-left-color: #27ae60;
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.task-title-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.task-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #27ae60;
+}
+
+.task-title-section h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #2c3e50;
+  transition: color 0.3s;
+}
+
+.completed-text {
+  text-decoration: line-through;
+  color: #7f8c8d;
+}
+
+.task-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-delete {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 0.25rem;
+  color: #e74c3c;
+  transition: transform 0.2s;
+}
+
+.btn-delete:hover {
+  transform: scale(1.2);
+}
+
+.task-description {
+  color: #555;
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
+
+.task-meta {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+  color: #7f8c8d;
+}
+
+.task-priority {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.task-priority.priority-low {
+  color: #27ae60;
+}
+
+.task-priority.priority-medium {
+  color: #f39c12;
+}
+
+.task-priority.priority-high {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.task-due-date {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.task-due-date.overdue {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.overdue-badge {
+  background: #e74c3c;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .task-meta {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
