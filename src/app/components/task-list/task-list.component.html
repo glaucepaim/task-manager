@@ -1,0 +1,23 @@
+<div class="task-list-container">
+  <div *ngIf="(filteredTasks$ | async) as tasks">
+    <div class="stats" *ngIf="tasks.length > 0">
+      <span>📊 Total: {{ getStats(tasks).total }}</span>
+      <span>✅ Concluídas: {{ getStats(tasks).completed }}</span>
+      <span>⏳ Pendentes: {{ getStats(tasks).pending }}</span>
+    </div>
+
+    <div *ngIf="tasks.length === 0" class="empty-state">
+      <div class="empty-icon">📋</div>
+      <p>{{ getEmptyMessage() }}</p>
+    </div>
+
+    <div *ngIf="tasks.length > 0" class="tasks-grid">
+      <app-task-item 
+        *ngFor="let task of tasks" 
+        [task]="task"
+        (delete)="onDeleteTask($event)"
+        (toggleComplete)="onToggleTask($event)"
+      ></app-task-item>
+    </div>
+  </div>
+</div>
