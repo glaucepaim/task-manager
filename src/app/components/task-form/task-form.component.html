@@ -1,0 +1,57 @@
+<div class="task-form-container">
+  <h2>➕ Adicionar Nova Tarefa</h2>
+  
+  <form [formGroup]="taskForm" (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label for="title">Título *</label>
+      <input 
+        type="text" 
+        id="title" 
+        formControlName="title" 
+        placeholder="Ex: Estudar Angular"
+      >
+      <div *ngIf="title?.invalid && title?.touched" class="error-messages">
+        <small *ngIf="title?.errors?.['required']">O título é obrigatório</small>
+        <small *ngIf="title?.errors?.['minlength']">Mínimo de 3 caracteres</small>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="description">Descrição</label>
+      <textarea 
+        id="description" 
+        formControlName="description" 
+        placeholder="Detalhe sua tarefa..."
+        rows="3"
+      ></textarea>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="priority">Prioridade *</label>
+        <select id="priority" formControlName="priority">
+          <option value="low">Baixa</option>
+          <option value="medium">Média</option>
+          <option value="high">Alta</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="dueDate">Data de Vencimento</label>
+        <input 
+          type="date" 
+          id="dueDate" 
+          formControlName="dueDate"
+        >
+      </div>
+    </div>
+
+    <button 
+      type="submit" 
+      class="btn-submit"
+      [disabled]="taskForm.invalid"
+    >
+      📥 Criar Tarefa
+    </button>
+  </form>
+</div>
