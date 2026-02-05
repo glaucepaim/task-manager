@@ -1,0 +1,4 @@
+<div class="home-container">
+  <app-task-form (taskCreated)="onTaskCreated($event)"></app-task-form>
+  <app-task-list [filter]="'all'"></app-task-list>
+</div>
