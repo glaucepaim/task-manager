@@ -1,3 +1,4 @@
+// src/app/models/task.model.ts
 export interface Task {
   id?: number;
   title: string;
@@ -5,5 +6,6 @@ export interface Task {
   completed: boolean;
   priority: 'low' | 'medium' | 'high';
   dueDate?: string;
-  createdAt: string;
+  createdAt: string; 
+  updatedAt?: string;
 }
