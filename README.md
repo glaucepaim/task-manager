@@ -39,9 +39,18 @@ Aplicação de Gestão de Tarefas desenvolvida com Angular 16, TypeScript e RxJS
 - Node.js (v18 ou superior)
 - npm ou yarn
 
-### Clonar o repositório
-`git clone` https://github.com/glaucepaim/task-manager.git
-`cd task-manager`
+# 1. Clone e entre no projeto
+git clone https://github.com/glaucepaim/task-manager.git
+cd task-manager
+
+# 2. Instale as dependências
+npm install
+
+# 3. Inicie tudo com um comando! 🚀
+npm run dev
+
+# 4. Acesse http://localhost:4200 no navegador
+# ✅ Pronto para desenvolver!
 
 ## Geração de código automática
 Execute `ng generate component component-name` para gerar um novo componente. Você também pode usar `ng generate directive|pipe|service|class|guard|interface|enum|module` para gerar outros tipos de arquivos.
